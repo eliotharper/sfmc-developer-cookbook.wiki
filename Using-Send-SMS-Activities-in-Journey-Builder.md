@@ -13,6 +13,6 @@ While MobileConnect offers many different message templates, only Outbound templ
 
 When creating the Outbound message, set the **Send Method** to **Interaction** in order for the message to be available within a Journey Builder Interaction.
 
-> Note: if the 'Interaction' option isn't available, then open a support case as this indicates MobileConnect has not been provisioned correctly.
+> **Tip:** if the 'Interaction' option isn't available, then open a support case as this indicates MobileConnect has not been provisioned correctly.
 
 
