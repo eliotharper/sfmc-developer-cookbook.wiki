@@ -29,3 +29,19 @@ Next we need to create an Import Definition to Import Contact Data (most likely 
 1. From the MobileConnect Overview page, select **Import Definitions** from the **Manage** menu in the Contacts panel (located in the top right hand corner).
 2. Click the **Create** button in the top right corner
 3. In the Target Destination modal dialog, select the 'Import into a List' option then click **OK**.
+4. In the Reference File panel, select **From Existing Data Extension** from the menu and browse to the Data Extension containing your mobile subscriber data.
+5. In **Destination List**, select the MobileConnect list that you created earlier, agree to the Opt-in Policy and click Done
+6. Click Next
+7. Map the fields in your Data Extension to the MobileConnect list. Note that Contact Key, Mobile Number and Locale are required fields. If you don't have a Locale field in your Data Extension, you will need to create one. Refer to the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) list of country codes.
+8. Click Next
+9. Enter a name in the Definition Name field
+10. Select the short code or long code in the code menu
+11. Select the associated keyword in the keyword menu
+12. Click Next and Finish
+
+> Note: as an alternative to creating a MobileConnect list and setting the Import Definition to import into the list, you can choose to import directly into your 'All Contacts - Mobile' list, depending how you prefer to manage your data.
+
+## Automation
+Once you've created your Import Definition, you can schedule the import to run from Automation Studio as part of an Automation by dragging an Import Mobile Contacts Activity to the Automation Canvas and selecting the Import Activity you created earlier.
+
+You would typically run this Activity prior to a Fire Event Activity (when the Contacts are injected into an Interaction).
