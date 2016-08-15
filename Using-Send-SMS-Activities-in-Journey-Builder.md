@@ -34,9 +34,9 @@ Next we need to create an Import Definition to Import Contact Data (most likely 
 6. Click Next
 7. Map the fields in your Data Extension to the MobileConnect list. Note that Contact Key, Mobile Number and Locale are required fields. If you don't have a Locale field in your Data Extension, you will need to create one. Refer to the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) list of country codes.
 8. Click Next
-9. Enter a name in the Definition Name field
-10. Select the short code or long code in the code menu
-11. Select the associated keyword in the keyword menu
+9. Enter a name in the **Definition Name** field
+10. Select the short code or long code in the **code** menu
+11. Select the associated keyword in the **keyword** menu
 12. Click Next and Finish
 
 > Note: as an alternative to creating a MobileConnect list and setting the Import Definition to import into the list, you can choose to import directly into your 'All Contacts - Mobile' list, depending how you prefer to manage your data.
